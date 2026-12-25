@@ -22,6 +22,17 @@ It helps identify business trends, evaluate operational performance, understand 
 - Evaluate advertising campaigns and marketing channel effectiveness.
 - Develop actionable business insights using interactive Power BI dashboards.
 
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard development and visualization |
+| Power Query | Data cleaning and transformation |
+| DAX | KPI calculations and business measures |
+| Data Modeling | Relationships between multiple tables |
+| Excel / Structured Data | Data source and preparation |
+
+
 ## 📊 Dashboard Pages & Analysis
 
 ### 1. Executive Dashboard
@@ -98,6 +109,7 @@ Focuses on understanding customer behavior and product performance.
 - Product Stock-Level Analysis
 - Revenue by Customer Segment
 
+
 **Business Objective:**
 
 Understand customer preferences, identify valuable customer segments, evaluate product performance, and identify opportunities to improve customer retention.
@@ -135,16 +147,6 @@ Evaluates marketing campaigns and advertising performance.
 
 The report identifies positive advertising performance and recommends increasing the budget for the best-performing marketing channel.
 
-## 🛠️ Tools & Technologies
-
-| Tool | Purpose |
-|---|---|
-| Microsoft Power BI | Dashboard development and visualization |
-| Power Query | Data cleaning and transformation |
-| DAX | KPI calculations and business measures |
-| Data Modeling | Relationships between multiple tables |
-| Excel / Structured Data | Data source and preparation |
-
 ## 📂 Data Model
 
 The project uses multiple business-related tables, including:
@@ -161,15 +163,6 @@ The project uses multiple business-related tables, including:
 
 These tables support analysis across sales, customers, products, delivery, feedback, and marketing activities.
 
-## 📈 Key Business Findings
-
-| Metric | Reported Result |
-|---|---:|
-| Repeated Customer Rate | 59.69% |
-| On-Time Delivery Rate | 69.40% |
-| Marketing ROAS | 1.97 |
-| Marketing CTR | 10.09% |
-| Delivery Target | 85% |
 
 ### Business Recommendations
 
@@ -204,10 +197,14 @@ These tables support analysis across sales, customers, products, delivery, feedb
 
 **Data Analyst Portfolio Project**
 
-This project demonstrates practical skills in transforming business data into meaningful insights using Power BI and business intelligence techniques.
+Aspiring Data Analyst | Excel  | Power Bi | Sales , Marketing , Delivery Performance Data Analysis
 
-⭐ If you find this project useful, feel free to explore the repository and share your feedback.
+Linkedin ID - www.linkedin.com/in/drashti-patel-038418303
 
----
+Email ID - dvpatel050198@gmail.com
+
+⭐ If you find this project interesting, feel free to explore the repository and share your feedback!
+
+Thank you for visiting my CPI Inflation Analysis Project.
 
 **Thank you for visiting my project!**
