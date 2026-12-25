@@ -33,6 +33,25 @@ It helps identify business trends, evaluate operational performance, understand 
 | Excel / Structured Data | Data source and preparation |
 
 
+## 📂 Data Model
+
+<img width="607" height="398" alt="Screenshot 2026-12-25 161459" src="https://github.com/user-attachments/assets/e48db066-1103-4cdf-9488-0614cd8d051e" />
+
+The project uses multiple business-related tables, including:
+
+- Blinkit_Orders
+- Blinkit_Products
+- Blinkit_Customer
+- Blinkit_Order_items
+- Blinkit_Delivery_Performance
+- Blinkit_Customer_Feedback
+- Blinkit_Marketing_Performance
+- Calendar
+- Measure
+
+These tables support analysis across sales, customers, products, delivery, feedback, and marketing activities.
+
+
 ## 📊 Dashboard Pages & Analysis
 
 ### 1. Executive Dashboard
@@ -41,7 +60,7 @@ It helps identify business trends, evaluate operational performance, understand 
 
 Provides an overall snapshot of Blinkit's business performance.
 
-**Key Performance Indicators:**
+**Key Performance Indicators(KPI):**
 - Total Revenue
 - Total Profit
 - Total Orders
@@ -56,7 +75,7 @@ Provides an overall snapshot of Blinkit's business performance.
 - Top 10 Products by Revenue
 - Category-wise Performance
 
-**Business Insight:**
+**Insight:**
 
 The dashboard highlights a Repeated Customer Rate of **59.69%**. The report also identifies declining revenue in December and suggests targeted offers to encourage repeat purchases.
 
@@ -67,7 +86,7 @@ The dashboard highlights a Repeated Customer Rate of **59.69%**. The report also
 
 Evaluates delivery operations and customer experience.
 
-**Key Performance Indicators:**
+**Key Performance Indicators:(KPI)**
 - On-Time Delivery %
 - Average Order Value
 - Total Revenue
@@ -82,7 +101,7 @@ Evaluates delivery operations and customer experience.
 - Area-wise Customer Performance
 - Product Category Analysis
 
-**Business Insight:**
+**Insight:**
 
 The dashboard reports an On-Time Delivery Rate of **69.40%**, indicating an opportunity to improve delivery efficiency. The suggested improvement target is 85%.
 
@@ -94,7 +113,7 @@ The dashboard reports an On-Time Delivery Rate of **69.40%**, indicating an oppo
 
 Focuses on understanding customer behavior and product performance.
 
-**Key Performance Indicators:**
+**Key Performance Indicators(KPI):**
 - Total Customers
 - Total Orders
 - Average Rating
@@ -122,7 +141,7 @@ Understand customer preferences, identify valuable customer segments, evaluate p
 
 Evaluates marketing campaigns and advertising performance.
 
-**Key Performance Indicators:**
+**Key Performance Indicators(KPI):**
 - Total Ad Spend
 - Total Impressions
 - Total Clicks
@@ -140,27 +159,12 @@ Evaluates marketing campaigns and advertising performance.
 - Marketing Conversion Funnel
 - Campaign-wise Performance
 
-**Business Insights:**
+**Insights:**
 
 - ROAS: **1.97**
 - CTR: **10.09%**
 
 The report identifies positive advertising performance and recommends increasing the budget for the best-performing marketing channel.
-
-## 📂 Data Model
-
-<img width="607" height="398" alt="Screenshot 2026-12-25 161459" src="https://github.com/user-attachments/assets/e48db066-1103-4cdf-9488-0614cd8d051e" />
-
-🔗 Data Modeling & Relationships
-Developed a relational data model in Power BI by connecting multiple tables using primary keys and foreign keys to enable integrated business analysis.
-
-Relationship Types Used:
-Relationship	Description	Purpose
-One-to-One (1:1)	One record in Table A matches one record in Table B.	Connect tables with unique records.
-One-to-Many (1:*)	One record in Table A can relate to multiple records in Table B.	Connect customers, products, orders, and other transactional data.
-Many-to-Many (:)	Multiple records in both tables can relate to each other.	Handle complex relationships between datasets where necessary.
-
-These tables support analysis across sales, customers, products, delivery, feedback, and marketing activities.
 
 
 ### Business Recommendations
@@ -171,7 +175,7 @@ These tables support analysis across sales, customers, products, delivery, feedb
 4. **Product Performance:** Monitor product categories and stock levels to identify improvement opportunities.
 5. **Revenue Growth:** Monitor monthly revenue trends and investigate periods of declining performance.
 
-## 💡 Skills Demonstrated
+## 💡 Skills
 
 - Data Cleaning & Transformation
 - Power Query
