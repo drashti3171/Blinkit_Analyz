@@ -149,17 +149,16 @@ The report identifies positive advertising performance and recommends increasing
 
 ## 📂 Data Model
 
-The project uses multiple business-related tables, including:
+<img width="607" height="398" alt="Screenshot 2026-12-25 161459" src="https://github.com/user-attachments/assets/e48db066-1103-4cdf-9488-0614cd8d051e" />
 
-- Blinkit_Orders
-- Blinkit_Products
-- Blinkit_Customer
-- Blinkit_Order_items
-- Blinkit_Delivery_Performance
-- Blinkit_Customer_Feedback
-- Blinkit_Marketing_Performance
-- Calendar
-- Measure
+🔗 Data Modeling & Relationships
+Developed a relational data model in Power BI by connecting multiple tables using primary keys and foreign keys to enable integrated business analysis.
+
+Relationship Types Used:
+Relationship	Description	Purpose
+One-to-One (1:1)	One record in Table A matches one record in Table B.	Connect tables with unique records.
+One-to-Many (1:*)	One record in Table A can relate to multiple records in Table B.	Connect customers, products, orders, and other transactional data.
+Many-to-Many (:)	Multiple records in both tables can relate to each other.	Handle complex relationships between datasets where necessary.
 
 These tables support analysis across sales, customers, products, delivery, feedback, and marketing activities.
 
