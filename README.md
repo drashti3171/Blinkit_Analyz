@@ -1,4 +1,4 @@
-# 🛒 Blinkit Business Performance Analysis | Power BI
+# Blinkit Business Performance Analysis | Power BI
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Measures-blue?style=for-the-badge)
