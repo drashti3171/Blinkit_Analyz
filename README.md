@@ -5,7 +5,7 @@
 ![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Transformation-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on analyzing Blinkit's business performance using **Microsoft Power BI**. The objective is to transform business data into meaningful insights through interactive dashboards, KPI tracking, and visual analytics.
 
@@ -13,7 +13,7 @@ The dashboard provides a comprehensive view of business operations, covering rev
 
 It helps identify business trends, evaluate operational performance, understand customer engagement, and support data-driven decision-making.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyze overall business performance and revenue trends.
 - Evaluate customer segmentation and repeat purchasing behavior.
@@ -22,7 +22,7 @@ It helps identify business trends, evaluate operational performance, understand 
 - Evaluate advertising campaigns and marketing channel effectiveness.
 - Develop actionable business insights using interactive Power BI dashboards.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -33,7 +33,7 @@ It helps identify business trends, evaluate operational performance, understand 
 | Excel / Structured Data | Data source and preparation |
 
 
-## 📂 Data Model
+##  Data Model
 
 <img width="607" height="398" alt="Screenshot 2026-12-25 161459" src="https://github.com/user-attachments/assets/e48db066-1103-4cdf-9488-0614cd8d051e" />
 
@@ -52,7 +52,7 @@ The project uses multiple business-related tables, including:
 These tables support analysis across sales, customers, products, delivery, feedback, and marketing activities.
 
 
-## 📊 Dashboard Pages & Analysis
+##  Dashboard Pages & Analysis
 
 ### 1. Executive Dashboard
 
@@ -175,7 +175,7 @@ The report identifies positive advertising performance and recommends increasing
 4. **Product Performance:** Monitor product categories and stock levels to identify improvement opportunities.
 5. **Revenue Growth:** Monitor monthly revenue trends and investigate periods of declining performance.
 
-## 💡 Skills
+##  Skills
 
 - Data Cleaning & Transformation
 - Power Query
@@ -190,13 +190,13 @@ The report identifies positive advertising performance and recommends increasing
 - Data Visualization
 - Business Insights & Decision-Making
 
-## 📁 Project Files
+##  Project Files
 
 | File | Description |
 |---|---|
 | Blinkit.pbix | Complete Power BI project file |
 
-## 👨‍💻 Author
+##  Author
 
 **Data Analyst Portfolio Project**
 
@@ -206,7 +206,7 @@ Linkedin ID - www.linkedin.com/in/drashti-patel-038418303
 
 Email ID - dvpatel050198@gmail.com
 
-⭐ If you find this project interesting, feel free to explore the repository and share your feedback!
+ If you find this project interesting, feel free to explore the repository and share your feedback!
 
 Thank you for visiting my CPI Inflation Analysis Project.
 
